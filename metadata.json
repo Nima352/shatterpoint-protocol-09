@@ -1,0 +1,6 @@
+{
+  "name": "SHATTERPOINT // PROTOCOL 09",
+  "description": "A browser-native 3D Tactical Kinetic FPS built with Three.js, procedural PBR materials, real-time crystal shattering, Chrono-Focus time dilation, and procedural Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
